@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Харків — Місто-герой</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background-color: #1a3a5f;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background: #e9ecef;
+            padding: 10px;
+            margin: 20px 0;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1a3a5f;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4a90e2;
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        h2 {
+            color: #1a3a5f;
+            border-left: 5px solid #4a90e2;
+            padding-left: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table th {
+            background-color: #f8f9fa;
+            color: #1a3a5f;
+        }
+
+        table tr:hover {
+            background-color: #f1f7ff;
+        }
+
+        blockquote {
+            background: #f9f9f9;
+            border-left: 10px solid #ccc;
+            margin: 1.5em 10px;
+            padding: 0.5em 10px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+            background: #f8f9fa;
+            border-radius: 0 0 8px 8px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 15px; }
+            nav ul { flex-direction: column; gap: 10px; }
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🏙️ Харків: Місто-герой</h1>
+        <p>Перлина східної України та місто незламних людей</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#history">Історія</a></li>
+            <li><a href="#places">Визначні місця</a></li>
+            <li><a href="#stats">Факти</a></li>
+        </ul>
+    </nav>
+
+    <section id="history">
+        <h2>📜 Трохи історії</h2>
+        <p>Харків був заснований у <b>1654 році</b>. Це місто, де завжди перетиналися торгові шляхи та наукові думки. Протягом своєї історії він встиг побувати і військовою фортецею, і столицею України.</p>
+    </section>
+
+    <section id="places">
+        <h2>📍 Що варто побачити?</h2>
+        <p>Харківська архітектура вражає своїм масштабом:</p>
+        <ul>
+            <li><b>Держпром</b> — перший хмарочос України.</li>
+            <li><b>Площа Свободи</b> — місце масштабних подій.</li>
+            <li><b>Центральний парк</b> — ідеальне місце для відпочинку.</li>
+        </ul>
+        <blockquote>
+            "Харків — це місто, яке закохує в себе з першої прогулянки по Сумській."
+        </blockquote>
+    </section>
+
+    <section id="stats">
+        <h2>📊 Статистика міста</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Параметр</th>
+                    <th>Значення</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Рік заснування</td>
+                    <td>1654</td>
+                </tr>
+                <tr>
+                    <td>Кількість ВНЗ</td>
+                    <td>Понад 60</td>
+                </tr>
+                <tr>
+                    <td>Метрополітен</td>
+                    <td>3 лінії, 30 станцій</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>© 2026 Харків — місто, що живе і перемагає. Слава Україні!</p>
+    </footer>
+</div>
+
+</body>
+</html>
